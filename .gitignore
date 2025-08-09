@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+.coverage
+.pytest_cache/
+
+# Trello CLI specific
+.trello_credentials
+config.json
